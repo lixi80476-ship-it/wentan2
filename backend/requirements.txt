@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+aiosqlite
+chromadb
+pymupdf
+langchain 
+openai
+pydantic-settings
+
